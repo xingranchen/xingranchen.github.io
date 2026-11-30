@@ -1,116 +1,195 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/">
+  <link rel="stylesheet" href="./CXR_files/jemdoc.css">
+  <title>Research Group</title>
 
-<link rel="stylesheet" href="./CXR_files/jemdoc.css" type="text/css">
-<title>Research Group</title>
+  <style>
+    /* Page layout */
+    #tlayout > tbody > tr > td {
+      vertical-align: top;
+    }
+
+    /* Space above the page title */
+    td#layout-content {
+      padding-top: 18px;
+    }
+
+    #layout-content > h1 {
+      margin-top: 0;
+    }
+
+    /* Content links */
+    #layout-content a {
+      color: #527bbd;
+      text-decoration: none;
+    }
+
+    /* Current members */
+    .member {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .member img {
+      width: 120px;
+      height: 150px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border-radius: 4px;
+    }
+
+    .member p {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* Alumni */
+    .alumni-list li {
+      margin-bottom: 14px;
+      line-height: 1.6;
+    }
+  </style>
 </head>
+
 <body>
-<script type="text/javascript">
-var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
-</script><script src="./CXR_files/ga.js" type="text/javascript"></script>
-<script type="text/javascript">
-try {
-    var pageTracker = _gat._getTracker("UA-25435323-1");
-    pageTracker._trackPageview();
-} catch(err) {}</script>
-<table summary="Table for page layout." id="tlayout">
-<tbody><tr valign="top">
+
+<table id="tlayout">
+<tbody>
+<tr>
+
+<!-- Navigation Menu -->
+
 <td id="layout-menu">
-<div class="menu-category">Xingran Chen</div>
-<div class="menu-item"><a href="index.html">Home</a></div>
-<div class="menu-item"><a href="CXR_Awards.html">Awards</a></div>
-<div class="menu-item"><a href="CXR_Service.html">Service</a></div>
-<div class="menu-category">Research</div>
-<div class="menu-item"><a href="Research_Overview.html">Overview</a></div>
-<div class="menu-item"><a href="Research_Group.html">Group</a></div>
-<div class="menu-item"><a href="Research_Publications.html">Publications</a></div>
-<div class="menu-item"><a href="Research_Artifacts.html">Artifacts</a></div>
-<div class="menu-category">Presentations</div>
-<div class="menu-item"><a href="Presentations_Talks.html">Invited Talks</a></div>
-<div class="menu-item"><a href="Presentations_Professional.html">Professional Talks</a></div>
-<div class="menu-item"><a href="Presentations_Teaching.html">Teaching</a></div>
+
+  <div class="menu-category">Xingran Chen</div>
+  <div class="menu-item"><a href="index.html">Home</a></div>
+  <div class="menu-item"><a href="CXR_Awards.html">Awards</a></div>
+  <div class="menu-item"><a href="CXR_Service.html">Service</a></div>
+
+  <div class="menu-category">Research</div>
+  <div class="menu-item"><a href="Research_Overview.html">Overview</a></div>
+  <div class="menu-item"><a href="Research_Group.html">Group</a></div>
+  <div class="menu-item"><a href="Research_Publications.html">Publications</a></div>
+  <div class="menu-item"><a href="Research_Artifacts.html">Artifacts</a></div>
+
+  <div class="menu-category">Presentations</div>
+  <div class="menu-item"><a href="Presentations_Talks.html">Invited Talks</a></div>
+  <div class="menu-item"><a href="Presentations_Professional.html">Professional Talks</a></div>
+  <div class="menu-item"><a href="Presentations_Teaching.html">Teaching</a></div>
+
 </td>
+
+<!-- Main Content -->
+
 <td id="layout-content">
-<div id="toptitle">
+
 <h1>Decentralized Intelligence Group</h1>
-</div>
+
+<!-- Group Introduction -->
+
 <p>
-Our research explore fundamental limits and algorithm design for decentralized learning and decision-making in networked systems. As intelligent systems evolve from isolated agents to large-scale interconnected networks, fundamental questions arise regarding how information, learning, and decision-making interact across distributed systems. Our goal is to establish rigorous theoretical principles and analytical frameworks for understanding, designing, and optimizing such systems.
+  Our research explores fundamental limits and algorithm design for decentralized information processing, learning, and decision-making in networked systems. As intelligent systems evolve from isolated agents to large-scale interconnected networks, fundamental questions arise regarding how information, learning, and decision-making interact across distributed systems. Our goal is to establish rigorous theoretical principles and analytical frameworks for understanding, designing, and optimizing such systems.
 </p>
 
 <p>
-To this end, we draw upon information theory as a unifying framework, complemented by tools from learning theory, stochastic processes, and network science. We aim to characterize the fundamental limits, emergent behaviors, and design principles of intelligent networked systems, while advancing the mathematical foundations needed to support the next generation of distributed intelligence.
+  To this end, we draw upon information theory as a unifying framework, complemented by tools from learning theory, stochastic processes, and network science. We aim to characterize the fundamental limits, emergent behaviors, and design principles of intelligent networked systems, while advancing the mathematical foundations needed to support the next generation of distributed intelligence.
 </p>
 
 <p>
-Although our primary focus is on fundamental theory, we are equally committed to translating theoretical insights into practical methods that enable real-world applications, thereby connecting mathematical rigor to technological innovation and societal impact.
+  Although our primary focus is on fundamental theory, we are equally committed to translating theoretical insights into practical methods that enable real-world applications, thereby connecting mathematical rigor to technological innovation and societal impact.
 </p>
-  
+
+<!-- Current Members -->
+
 <h2>Current Members</h2>
 
 <h3>Master's Students</h3>
-<table class="imgtable"><tbody><tr><td>
-<img src="./Research_Group/Zhuangyi.jpg" alt="" width="150px">&nbsp;</td>
-<td align="left"><p>Yi Zhuang<br> 
-Fall 2024 - present | Master's Student, UESTC<br> 
-Spring 2024 | Undergraduate Thesis Student, Sichuan University<br>
-co-advised with Prof. Kun Yang</p>
-</td></tr></tbody></table>
 
-<table class="imgtable"><tbody><tr><td>
-<img src="./Research_Group/Taichun.jpg" alt="" width="150px">&nbsp;</td>
-<td align="left"><p>Taichun Yeh<br> 
-Spring 2025 - present | Master's Student, Rutgers University</p>
-</td></tr></tbody></table>
+<div class="member">
+  <img src="./Research_Group/Zhuangyi.jpg" alt="Yi Zhuang">
+  <p>
+    <strong>Yi Zhuang</strong><br>
+    Fall 2024 - present | Master's Student, UESTC<br>
+    Spring 2024 | Undergraduate Thesis Student, Sichuan University<br>
+    co-advised with Prof. Kun Yang
+  </p>
+</div>
 
-<table class="imgtable"><tbody><tr><td>
-<img src="./Research_Group/Jianer.jpg" alt="" width="150px">&nbsp;</td>
-<td align="left"><p>Jianer Lu<br> 
-Fall 2026 - present | Master's Thesis Student, SUTD</p>
-</td></tr></tbody></table>
+<div class="member">
+  <img src="./Research_Group/Taichun.jpg" alt="Taichun Yeh">
+  <p>
+    <strong>Taichun Yeh</strong><br>
+    Spring 2025 - present | Master's Student, Rutgers University
+  </p>
+</div>
 
+<div class="member">
+  <img src="./Research_Group/Jianer.jpg" alt="Jianer Lu">
+  <p>
+    <strong>Jianer Lu</strong><br>
+    Fall 2026 - present | Master's Thesis Student, SUTD
+  </p>
+</div>
 
 <h3>Undergraduate Students</h3>
-<table class="imgtable"><tbody><tr><td>
-<img src="./Research_Group/shunjiebi.jpg" alt="" width="150px" height="190px">&nbsp;</td>
-<td align="left"><p>Shunjie Bi<br> 
-Fall 2026 - present | Undergraduate Research Assistant, Imperial College London<br>
-Summer 2026 | Summer Intern, Imperial College London</p>
-</td></tr></tbody></table>
+
+<div class="member">
+  <img src="./Research_Group/shunjiebi.jpg" alt="Shunjie Bi">
+  <p>
+    <strong>Shunjie Bi</strong><br>
+    Fall 2026 - present | Undergraduate Research Assistant, Imperial College London<br>
+    Summer 2026 | Summer Intern, Imperial College London
+  </p>
+</div>
+
+<!-- Alumni -->
 
 <h2>Alumni</h2>
+
 <h3>Former Master’s Students</h3>
-<table class="imgtable"><tbody><tr><td>
-<img src="./Research_Group/Likai.jpg" alt="" width="150px">&nbsp;</td>
-<td align="left"><p>Kai Li<br>
-Fall 2023 - Spring 2025 | Master's Student, UESTC<br>
-co-advised with Prof. Kun Yang<br>
-<span>&rarr;</span> Next: Meituan (Industry)</p>
-</td></tr></tbody></table>
+
+<ul class="alumni-list">
+
+  <li>
+    <strong>Kai Li</strong><br>
+    Fall 2023 - Spring 2025 | Master's Student, UESTC<br>
+    co-advised with Prof. Kun Yang<br>
+    &rarr; Next: Meituan (Industry)
+  </li>
+
+</ul>
 
 <h3>Former Undergraduate Students</h3>
-  
-<table class="imgtable"><tbody><tr><td>
-<img src="./Research_Group/RuoqiLu.jpg" alt="" width="150px" height="190px">&nbsp;</td>
-<td align="left"><p>Ruoqi Lu<br>
-Fall 2025 - Spring 2026 | Undergraduate Research Assistant, Xidian University<br>
-co-advised with Prof. Kun Yang<br>
-<span>&rarr;</span> Next: Master's student, UESTC, China
-</p>
-</td></tr></tbody></table>
 
-<table class="imgtable"><tbody><tr><td>
-<img src="./Research_Group/yangbohao.jpg" alt="" width="150px">&nbsp;</td>
-<td align="left"><p>Bohao Yang<br>
-Fall 2024 - Spring 2025 | Undergraduate Thesis Student, UESTC<br>
-<span>&rarr;</span> Next: Master's student, Southeast University, China
-</p>
+<ul class="alumni-list">
 
-</td></tr></tbody></table>
+  <li>
+    <strong>Ruoqi Lu</strong><br>
+    Fall 2025 - Spring 2026 | Undergraduate Research Assistant, Xidian University<br>
+    co-advised with Prof. Kun Yang<br>
+    &rarr; Next: Master's student, UESTC, China
+  </li>
 
+  <li>
+    <strong>Bohao Yang</strong><br>
+    Fall 2024 - Spring 2025 | Undergraduate Thesis Student, UESTC<br>
+    &rarr; Next: Master's student, Southeast University, China
+  </li>
 
-</body></html>
+</ul>
+
+<!-- End of Main Content -->
+
+</td>
+</tr>
+</tbody>
+</table>
+
+</body>
+</html>
