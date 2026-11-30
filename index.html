@@ -2,21 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/">
-
 <link rel="stylesheet" href="./CXR_files/jemdoc.css" type="text/css">
 <title>Xingran Chen Home</title>
 </head>
 <body>
-<script type="text/javascript">
-var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
-</script><script src="./CXR_files/ga.js" type="text/javascript"></script>
-<script type="text/javascript">
-try {
-    var pageTracker = _gat._getTracker("UA-25435323-1");
-    pageTracker._trackPageview();
-} catch(err) {}</script>
+  
 <table summary="Table for page layout." id="tlayout">
 <tbody><tr valign="top">
 <td id="layout-menu">
@@ -46,12 +36,6 @@ try {
   border-radius: 6px;
 }
   
-.profile-photo {
-  float: left;
-  width: 200px;
-  margin: 0 18px 10px 0;
-  border-radius: 6px;
-}
 .profile-bio {
   margin: 0;
   text-align: justify;
@@ -62,11 +46,13 @@ try {
   display: block;
   clear: both;
 }
+#layout-content a {
+  color: #527bbd;
+  text-decoration: none;
+}
 </style>
   
 <td id="layout-content">
-<div id="toptitle">
-</div>
 <h1>Xingran Chen (陈星燃)</h1>
 <div class="profile-block">
   <img src="./CXR_files/CXRAI.png" alt="Xingran Chen" class="profile-photo">
@@ -75,7 +61,7 @@ try {
     Assistant Professor, <a href="https://www.sutd.edu.sg/esd" style="text-decoration:none"><font color="#527bbd">Engineering Systems and Design Pillar</font></a><br>
     <a href="https://www.sutd.edu.sg/" style="text-decoration:none"><font color="#527bbd">Singapore University of Technology and Design</font></a><br>
     <a href="https://scholar.google.com/citations?hl=en&authuser=1&user=Ir6zpu4AAAAJ" style="text-decoration:none; color:#527bbd;">Google Scholar</a><br>
-    <a href="./CXR_files/cxr_cv.pdf" style="text-decoration:none; color:#527bbd;">Full CV</a><br>
+    <a href="./CXR_files/cxr_cv.pdf">Full CV</a><br>
     Email: xingranc@ieee.org or chen_xingran@sutd.edu.sg<br>
     Office: 1.702.11, Building 1, 8 Somapah Road, Singapore.
   <br><br>
@@ -86,11 +72,8 @@ try {
 </div>
 
   
-<!--<h2 style="color:#b22222;">Openings</h2>
-Our group is currently recruiting PhD students, postdoctoral researchers, visiting scholars/students, and research assistants. Interested candidates are encouraged to click <a href="CXR_files/Opening.pdf" style="text-decoration:none"><font color="#527bbd">here</font></a> for more details.
--->
   
-<!-- 插入 News 区块 -->
+<!-- Recent News -->
 <h2>Recent News</h2>
 <ul class="news" id="news-list">
   <li>
@@ -228,8 +211,6 @@ Our group is currently recruiting PhD students, postdoctoral researchers, visiti
     btn.textContent = expanded ? 'Less' : 'More';
   }
 
-  // 初始收起
-  setExpanded(false);
 
   btn.addEventListener('click', () => {
     const expanded = btn.getAttribute('aria-expanded') === 'true';
@@ -237,7 +218,7 @@ Our group is currently recruiting PhD students, postdoctoral researchers, visiti
   });
 })();
 </script>
-<!-- News 区块结束 -->
+<!-- End of Recent News -->
 
   
 </td>
