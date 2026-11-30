@@ -1,153 +1,266 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/">
+  <link rel="stylesheet" href="./CXR_files/jemdoc.css">
+  <title>Research Publications</title>
 
-<link rel="stylesheet" href="./CXR_files/jemdoc.css" type="text/css">
-<title>Research Publications</title>
+  <style>
+    /* Page layout */
+    #tlayout > tbody > tr > td {
+      vertical-align: top;
+    }
+
+    /* Space above the page title */
+    td#layout-content {
+      padding-top: 18px;
+    }
+
+    #layout-content > h1 {
+      margin-top: 0;
+    }
+
+    /* Content links */
+    #layout-content a {
+      color: #527bbd;
+      text-decoration: none;
+    }
+
+    /* Publication list and numbering */
+    #layout-content ol.publication-list {
+      list-style-type: decimal !important;
+      list-style-position: outside;
+      padding-left: 30px;
+      margin-top: 10px;
+    }
+
+    #layout-content ol.publication-list > li {
+      display: list-item !important;
+      list-style-type: decimal !important;
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    #layout-content ol.publication-list > li::marker {
+      content: normal;
+    }
+
+    /* Awards and invited papers */
+    .highlight {
+      color: #e05a4f;
+    }
+
+    /* Code links */
+    #layout-content a.code-link {
+      color: #3cb878;
+    }
+  </style>
 </head>
-<body>
-<script type="text/javascript">
-var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
-</script><script src="./CXR_files/ga.js" type="text/javascript"></script>
-<script type="text/javascript">
-try {
-    var pageTracker = _gat._getTracker("UA-25435323-1");
-    pageTracker._trackPageview();
-} catch(err) {}</script>
-<table summary="Table for page layout." id="tlayout">
-<tbody><tr valign="top">
-<td id="layout-menu">
-<div class="menu-category">Xingran Chen</div>
-<div class="menu-item"><a href="index.html">Home</a></div>
-<div class="menu-item"><a href="CXR_Awards.html">Awards</a></div>
-<div class="menu-item"><a href="CXR_Service.html">Service</a></div>
-<div class="menu-category">Research</div>
-<div class="menu-item"><a href="Research_Overview.html">Overview</a></div>
-<div class="menu-item"><a href="Research_Group.html">Group</a></div>
-<div class="menu-item"><a href="Research_Publications.html">Publications</a></div>
-<div class="menu-item"><a href="Research_Artifacts.html">Artifacts</a></div>
-<div class="menu-category">Presentations</div>
-<div class="menu-item"><a href="Presentations_Talks.html">Invited Talks</a></div>
-<div class="menu-item"><a href="Presentations_Professional.html">Professional Talks</a></div>
-<div class="menu-item"><a href="Presentations_Teaching.html">Teaching</a></div>
-</td>
-<td id="layout-content">
-<div id="toptitle">
-<h1>Publications</h1>
-</div>
-<dd><p></p></dd>
-<h2>Preprints</h2>
-<dl>
-</dl>
-<ol>
-<li> 
-<b>X. Chen</b>, P. Parag, and S. El Rouayheb, <a href="publications/Asilomar.pdf" style="text-decoration:none"><font color="#527bbd">Create, Duplicate, or Be Eaten: Random-Walk Learning vs. the Pac-Man Attack</font></a>, under review. <font color="#e05a4f">[Invited Paper]</font>
-</li>
-<li>
-T. Yeh, <b>X. Chen</b>, <a href="https://arxiv.org/abs/2610.14716" style="text-decoration:none"><font color="#527bbd">Multi-Token Random-Walk Learning via Meeting-Triggered Information Exchange</font></a>, under review.</p>
-</li>
-  
-<li>
-Y. Zhuang, K. Yang, <b>X. Chen*</b>, <a href="https://arxiv.org/abs/2601.08760" style="text-decoration:none"><font color="#527bbd">Adaptive Requesting in Decentralized Edge Networks via Non-Stationary Bandits</font></a>, under review. (*: correpsonding author)</p>
-</li>
-  
 
+<body>
+
+<table id="tlayout">
+<tbody>
+<tr>
+
+<!-- Navigation Menu -->
+
+<td id="layout-menu">
+
+  <div class="menu-category">Xingran Chen</div>
+  <div class="menu-item"><a href="index.html">Home</a></div>
+  <div class="menu-item"><a href="CXR_Awards.html">Awards</a></div>
+  <div class="menu-item"><a href="CXR_Service.html">Service</a></div>
+
+  <div class="menu-category">Research</div>
+  <div class="menu-item"><a href="Research_Overview.html">Overview</a></div>
+  <div class="menu-item"><a href="Research_Group.html">Group</a></div>
+  <div class="menu-item"><a href="Research_Publications.html">Publications</a></div>
+  <div class="menu-item"><a href="Research_Artifacts.html">Artifacts</a></div>
+
+  <div class="menu-category">Presentations</div>
+  <div class="menu-item"><a href="Presentations_Talks.html">Invited Talks</a></div>
+  <div class="menu-item"><a href="Presentations_Professional.html">Professional Talks</a></div>
+  <div class="menu-item"><a href="Presentations_Teaching.html">Teaching</a></div>
+
+</td>
+
+<!-- Main Content -->
+
+<td id="layout-content">
+
+<h1>Publications</h1>
+
+<!-- Preprints -->
+
+<h2>Preprints</h2>
+
+<ol class="publication-list">
+
+  <li>
+    <strong>X. Chen</strong>, P. Parag, and S. El Rouayheb,
+    <a href="publications/Asilomar.pdf">Create, Duplicate, or Be Eaten: Random-Walk Learning vs. the Pac-Man Attack</a>,
+    under review.
+    <span class="highlight">[Invited Paper]</span>
+  </li>
+
+  <li>
+    T. Yeh, <strong>X. Chen</strong>,
+    <a href="https://arxiv.org/abs/2610.14716">Multi-Token Random-Walk Learning via Meeting-Triggered Information Exchange</a>,
+    under review.
+  </li>
+
+  <li>
+    Y. Zhuang, K. Yang, <strong>X. Chen*</strong>,
+    <a href="https://arxiv.org/abs/2601.08760">Adaptive Requesting in Decentralized Edge Networks via Non-Stationary Bandits</a>,
+    under review. (*: correpsonding author)
+  </li>
 
 </ol>
 
-
+<!-- Journal Papers -->
 
 <h2>Journal Papers</h2>
-<dl>
-</dl>
-<ol>
-<li>
-<p><b>X. Chen</b>, P. Parag, R. Bhagat, and S. El Rouayheb, <a href="https://arxiv.org/abs/2601.07674" style="text-decoration:none"><font color="#527bbd">Self-Creating Random Walks for Decentralized Learning under Pac-Man Attacks</font></a>, <I>IEEE Journal on Selected Areas in Communications (JSAC)</I>, 2026.</p>
-</li>
-  
-<li><b>X. Chen</b>, K. Li, and K. Yang,  <a href="https://arxiv.org/abs/2407.02930" style="text-decoration:none"><font color="#527bbd">Timely Requesting for Time-Critical Content Users in Decentralized F-RANs</font></a>, <I>IEEE Transactions on Networking (ToN)</I>, 2025.</p>
-</li>
-<li><p><b>X. Chen</b>, Y. Zhuang, and K. Yang,  <a href="https://arxiv.org/abs/2403.05007" style="text-decoration:none"><font color="#527bbd">Age of Computing: A Metric of Computation Freshness in Communication and Computation Cooperative Networks</font></a>, <I>IEEE Transactions on Mobile Computing (TMC)</I>, 2025.</p>
-</li>
-    
-<li><p>H. Nikpey, J. Kim, <b>X. Chen</b>, S. Sarkar, and S. Saeedi Bidokhti,  <a href="https://arxiv.org/abs/2202.02467" style="text-decoration:none"><font color="#527bbd">Group Testing with Correlation under Edge-Faulty Graphs</font></a>, <I>IEEE Transactions on Information Theory (TIT)</I>, 2024.</p></li>
 
-<li><p><b>X. Chen</b>, H. Nikpey, J. Kim, S. Sarkar, and S. Saeedi-Bidokhti, <a href="https://arxiv.org/abs/2303.00141" style="text-decoration:none"><font color="#527bbd">Containing a Spread through Sequential Learning: To Exploit or to Explore?</font></a>, <I>Transactions on Machine Learning Research (TMLR)</I>, 2023.
+<ol class="publication-list">
 
-</p>
-</li>
+  <li>
+    <strong>X. Chen</strong>, P. Parag, R. Bhagat, and S. El Rouayheb,
+    <a href="https://arxiv.org/abs/2601.07674">Self-Creating Random Walks for Decentralized Learning under Pac-Man Attacks</a>,
+    <i>IEEE Journal on Selected Areas in Communications (JSAC)</i>, 2026.
+  </li>
 
-<li><p>J. Kim, <b>X. Chen</b>,  H. Nikpey, S. Saeedi-Bidokhti and S. Sarkar, <a href="https://royalsocietypublishing.org/doi/10.1098/rsos.211927" style="text-decoration:none"><font color="#527bbd">Tracing and Testing Multiple Generations of Contacts to COVID-19 Cases: Cost-Benefit Tradeoffs</font></a>, <I>Royal Society Open Science</I>, 2022. <a href="https://github.com/jungyeol-kim/RSOS-contact-tracing" style="text-decoration:none"><font color="#3cb878">[Code]</font></a></p>
-</li>
+  <li>
+    <strong>X. Chen</strong>, K. Li, and K. Yang,
+    <a href="https://arxiv.org/abs/2407.02930">Timely Requesting for Time-Critical Content Users in Decentralized F-RANs</a>,
+    <i>IEEE Transactions on Networking (ToN)</i>, 2025.
+  </li>
 
-<li><p><b>X. Chen</b>, K. Gatsis, H. Hassani and S. Saeedi-Bidokhti, <a href="https://arxiv.org/abs/1912.01473" style="text-decoration:none"><font color="#527bbd">Age of Information in Random Access Channels</font></a>,
-<I>IEEE Transactions on Information Theory (TIT)</I>, 2022.
-<font color="#e05a4f">[IEEE Communications Society & Information Theory Society Joint Paper Award]</font>
-</p>
-</li>
+  <li>
+    <strong>X. Chen</strong>, Y. Zhuang, and K. Yang,
+    <a href="https://arxiv.org/abs/2403.05007">Age of Computing: A Metric of Computation Freshness in Communication and Computation Cooperative Networks</a>,
+    <i>IEEE Transactions on Mobile Computing (TMC)</i>, 2025.
+  </li>
 
-<li><p><b> X. Chen</b>, S. Sarkar and M. H. Lotfi, <a href="https://arxiv.org/abs/1906.01187" style="text-decoration:none"><font color="#527bbd">The Interplay of Competition and Cooperation among Service Providers (Part II)</font></a>, <I>IEEE Transactions on Network Science and Engineering (TNSE)</I>, 2020.</p>
-</li>
+  <li>
+    H. Nikpey, J. Kim, <strong>X. Chen</strong>, S. Sarkar, and S. Saeedi Bidokhti,
+    <a href="https://arxiv.org/abs/2202.02467">Group Testing with Correlation under Edge-Faulty Graphs</a>,
+    <i>IEEE Transactions on Information Theory (TIT)</i>, 2024.
+  </li>
 
-<li><p><b>X. Chen</b>, S. Sarkar and M. H. Lotfi, <a href="https://arxiv.org/abs/1905.13423" style="text-decoration:none"><font color="#527bbd">The Interplay of Competition and Cooperation among Service Providers (Part I)</font></a>,
-<I>IEEE Transactions on Network Science and Engineering (TNSE)</I>, 2020.
-</p>
-</li>
+  <li>
+    <strong>X. Chen</strong>, H. Nikpey, J. Kim, S. Sarkar, and S. Saeedi-Bidokhti,
+    <a href="https://arxiv.org/abs/2303.00141">Containing a Spread through Sequential Learning: To Exploit or to Explore?</a>,
+    <i>Transactions on Machine Learning Research (TMLR)</i>, 2023.
+  </li>
 
-<li><p><b>X. Chen</b>, Y. Liu, and Z.Wan, <a href="https://www.cambridge.org/core/journals/anziam-journal/article/optimal-decision-making-for-online-and-offline-retailers-under-bops-mode/41EFF70E037B2569EA59FDFF79A8448C" style="text-decoration:none"><font color="#527bbd">Optimal Decision Making for Online and Offline Retailers under BOPS Mode</font></a>, <I>ANZIAM Journal</I>, 2016.</p>
-</li>
+  <li>
+    J. Kim, <strong>X. Chen</strong>, H. Nikpey, S. Saeedi-Bidokhti and S. Sarkar,
+    <a href="https://royalsocietypublishing.org/doi/10.1098/rsos.211927">Tracing and Testing Multiple Generations of Contacts to COVID-19 Cases: Cost-Benefit Tradeoffs</a>,
+    <i>Royal Society Open Science</i>, 2022.
+    <a href="https://github.com/jungyeol-kim/RSOS-contact-tracing" class="code-link">[Code]</a>
+  </li>
+
+  <li>
+    <strong>X. Chen</strong>, K. Gatsis, H. Hassani and S. Saeedi-Bidokhti,
+    <a href="https://arxiv.org/abs/1912.01473">Age of Information in Random Access Channels</a>,
+    <i>IEEE Transactions on Information Theory (TIT)</i>, 2022.
+    <span class="highlight">[IEEE Communications Society &amp; Information Theory Society Joint Paper Award]</span>
+  </li>
+
+  <li>
+    <strong>X. Chen</strong>, S. Sarkar and M. H. Lotfi,
+    <a href="https://arxiv.org/abs/1906.01187">The Interplay of Competition and Cooperation among Service Providers (Part II)</a>,
+    <i>IEEE Transactions on Network Science and Engineering (TNSE)</i>, 2020.
+  </li>
+
+  <li>
+    <strong>X. Chen</strong>, S. Sarkar and M. H. Lotfi,
+    <a href="https://arxiv.org/abs/1905.13423">The Interplay of Competition and Cooperation among Service Providers (Part I)</a>,
+    <i>IEEE Transactions on Network Science and Engineering (TNSE)</i>, 2020.
+  </li>
+
+  <li>
+    <strong>X. Chen</strong>, Y. Liu, and Z.Wan,
+    <a href="https://www.cambridge.org/core/journals/anziam-journal/article/optimal-decision-making-for-online-and-offline-retailers-under-bops-mode/41EFF70E037B2569EA59FDFF79A8448C">Optimal Decision Making for Online and Offline Retailers under BOPS Mode</a>,
+    <i>ANZIAM Journal</i>, 2016.
+  </li>
+
 </ol>
 
-    
+<!-- Conference Papers -->
+
 <h2>Conference Papers</h2>
-<dl>
-<dt></dt>
-<dd><p></p></dd>
-</dl>
-<ol>
-<li>
-<p><b>X. Chen</b>, R. Bhagat, G. Ayache, R. Bitar, Y. Gong, and S. El Rouayheb, <a href="https://arxiv.org/abs/2609.00078" style="text-decoration:none"><font color="#527bbd">RW-LoRA: Communication-Efficient Decentralized LoRA Fine-Tuning via Random Walks</font></a>, <I>IEEE ITW</I>, 2026.</p>
-</li>
 
-<li>
-<p><b>X. Chen</b>, P. Parag, R. Bhagat, Z. Liu, and S. El Rouayheb, <a href="https://arxiv.org/abs/2508.05663" style="text-decoration:none"><font color="#527bbd">Random Walk Learning and the Pac-Man Attack</font></a>, <I>IEEE ISIT</I>, 2026.</p>
-</li>
-  
-<li>
-<p><b>X. Chen</b>, N. NaderiAlizadeh, A. Ribeiro, and S. Saeedi Bidokhti,  <a href="https://arxiv.org/abs/2601.12662" style="text-decoration:none"><font color="#527bbd">Decentralized Learning Strategies for Estimation Error Minimization with Graph Neural Networks</font></a>, <I>IEEE ICASSP</I>, 2026. [<a href="https://arxiv.org/abs/2404.03227" style="text-decoration:none"><font color="#527bbd">Full Paper</font></a>]</p>
-</li>
-  
-<li><p>H. Nikpey, J. Kim, <b>X. Chen</b>, S. Sarkar, and S. Saeedi Bidokhti,  <a href="https://ieeexplore.ieee.org/document/9834777" style="text-decoration:none"><font color="#527bbd">Group Testing with Correlation via Edge-Faulty Graphs</font></a>,
-<I>IEEE ISIT</I>, 2022.</p>
-</li>
+<ol class="publication-list">
 
-<li><p><b>X. Chen</b>, R. Liu, S. Wang, and S. Saeedi-Bidokhti, <a href="https://ieeexplore.ieee.org/document/9518092" style="text-decoration:none"><font color="#527bbd">Timely Broadcasting in  Erasure Networks: Age-Rate Tradeoffs</font></a>，<I>IEEE ISIT</I>, 2021.</p>
-</li>
+  <li>
+    <strong>X. Chen</strong>, R. Bhagat, G. Ayache, R. Bitar, Y. Gong, and S. El Rouayheb,
+    <a href="https://arxiv.org/abs/2609.00078">RW-LoRA: Communication-Efficient Decentralized LoRA Fine-Tuning via Random Walks</a>,
+    <i>IEEE ITW</i>, 2026.
+  </li>
 
-<li><b>X. Chen</b>, X. Liao, and S. Saeedi-Bidokhti, <a href="https://arxiv.org/abs/2007.03652" style="text-decoration:none"><font color="#527bbd">Real-time Sampling and Estimation on Random Access Channels: Age of Information and Beyond</font></a>, <I>IEEE INFOCOM</I>, 2021. <font color="#e05a4f">[IEEE INFOCOM Student Conference Award]</font></p>
-</li>
+  <li>
+    <strong>X. Chen</strong>, P. Parag, R. Bhagat, Z. Liu, and S. El Rouayheb,
+    <a href="https://arxiv.org/abs/2508.05663">Random Walk Learning and the Pac-Man Attack</a>,
+    <i>IEEE ISIT</i>, 2026.
+  </li>
 
-<li><p><b>X. Chen</b>, K. Gatsis, H. Hassani, and S. Saeedi-Bidokhti, <a href="https://ieeexplore.ieee.org/document/9174254" style="text-decoration:none"><font color="#527bbd">Age of Information in Random Access Channels</font></a>,
-<I>IEEE ISIT</I>, 2020.</p>
-</li>
+  <li>
+    <strong>X. Chen</strong>, N. NaderiAlizadeh, A. Ribeiro, and S. Saeedi Bidokhti,
+    <a href="https://arxiv.org/abs/2601.12662">Decentralized Learning Strategies for Estimation Error Minimization with Graph Neural Networks</a>,
+    <i>IEEE ICASSP</i>, 2026.
+    [<a href="https://arxiv.org/abs/2404.03227">Full Paper</a>]
+  </li>
 
-<li><p><b>X. Chen</b> and S. Saeedi Bidokhti, <a href="https://ieeexplore.ieee.org/document/8989379" style="text-decoration:none"><font color="#527bbd">Benefits of Coding on Age of Information in Broadcast Networks</font></a>, 
-<I>IEEE ITW</I>, 2019.</p>
-</li>
-<li><p>M. Fereydounian, <b>X. Chen</b>, H. Hassani, and S. Saeedi Bidokhti, <a href="https://ieeexplore.ieee.org/document/8849696" style="text-decoration:none"><font color="#527bbd">Non-Asymptotic Coded Slotted ALOHA</font></a>,
-<I>IEEE ISIT</I>, 2019. <font color="#e05a4f">[IEEE ISIT Student Travel Grant]</font></p>
-</li>
+  <li>
+    H. Nikpey, J. Kim, <strong>X. Chen</strong>, S. Sarkar, and S. Saeedi Bidokhti,
+    <a href="https://ieeexplore.ieee.org/document/9834777">Group Testing with Correlation via Edge-Faulty Graphs</a>,
+    <i>IEEE ISIT</i>, 2022.
+  </li>
+
+  <li>
+    <strong>X. Chen</strong>, R. Liu, S. Wang, and S. Saeedi-Bidokhti,
+    <a href="https://ieeexplore.ieee.org/document/9518092">Timely Broadcasting in Erasure Networks: Age-Rate Tradeoffs</a>，
+    <i>IEEE ISIT</i>, 2021.
+  </li>
+
+  <li>
+    <strong>X. Chen</strong>, X. Liao, and S. Saeedi-Bidokhti,
+    <a href="https://arxiv.org/abs/2007.03652">Real-time Sampling and Estimation on Random Access Channels: Age of Information and Beyond</a>,
+    <i>IEEE INFOCOM</i>, 2021.
+    <span class="highlight">[IEEE INFOCOM Student Conference Award]</span>
+  </li>
+
+  <li>
+    <strong>X. Chen</strong>, K. Gatsis, H. Hassani, and S. Saeedi-Bidokhti,
+    <a href="https://ieeexplore.ieee.org/document/9174254">Age of Information in Random Access Channels</a>,
+    <i>IEEE ISIT</i>, 2020.
+  </li>
+
+  <li>
+    <strong>X. Chen</strong> and S. Saeedi Bidokhti,
+    <a href="https://ieeexplore.ieee.org/document/8989379">Benefits of Coding on Age of Information in Broadcast Networks</a>,
+    <i>IEEE ITW</i>, 2019.
+  </li>
+
+  <li>
+    M. Fereydounian, <strong>X. Chen</strong>, H. Hassani, and S. Saeedi Bidokhti,
+    <a href="https://ieeexplore.ieee.org/document/8849696">Non-Asymptotic Coded Slotted ALOHA</a>,
+    <i>IEEE ISIT</i>, 2019.
+    <span class="highlight">[IEEE ISIT Student Travel Grant]</span>
+  </li>
+
 </ol>
 
+<!-- End of Main Content -->
 
-
-    
 </td>
 </tr>
-</tbody></table>
+</tbody>
+</table>
 
-
-</body></html>
+</body>
+</html>
