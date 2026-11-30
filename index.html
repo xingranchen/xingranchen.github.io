@@ -1,229 +1,287 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-<link rel="stylesheet" href="./CXR_files/jemdoc.css" type="text/css">
-<title>Xingran Chen Home</title>
+  <link rel="stylesheet" href="./CXR_files/jemdoc.css">
+  <title>Xingran Chen Home</title>
+
+  <style>
+    /* Page layout */
+    #tlayout > tbody > tr > td {
+      vertical-align: top;
+    }
+
+    /* Space above the page title */
+    td#layout-content {
+      padding-top: 18px;
+    }
+
+    #layout-content > h1 {
+      margin-top: 0;
+    }
+
+    /* Content links */
+    #layout-content a {
+      color: #527bbd;
+      text-decoration: none;
+    }
+
+    /* Personal profile */
+    .profile-block {
+      line-height: 1.7;
+      display: flow-root;
+    }
+
+    .profile-photo {
+      float: left;
+      width: 200px;
+      margin: 0 18px 10px 0;
+      border-radius: 6px;
+    }
+
+    .profile-bio {
+      margin: 0;
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    /* Recent News */
+    .news {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .news li {
+      margin: 6px 0;
+    }
+
+    .news time {
+      color: #666;
+      margin-right: 8px;
+      white-space: nowrap;
+    }
+
+    /* Show only the first seven news items */
+    #news-list:not(.expanded) > li:nth-child(n+8) {
+      display: none !important;
+    }
+
+    /* More/Less button */
+    .btn {
+      margin-top: 8px;
+      padding: 6px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      background: #fff;
+      cursor: pointer;
+    }
+  </style>
 </head>
+
 <body>
-  
-<table summary="Table for page layout." id="tlayout">
-<tbody><tr valign="top">
+
+<table id="tlayout">
+<tbody>
+<tr>
+
+<!-- Navigation Menu -->
+
 <td id="layout-menu">
-<div class="menu-category">Xingran Chen</div>
-<div class="menu-item"><a href="index.html">Home</a></div>
-<div class="menu-item"><a href="CXR_Awards.html">Awards</a></div>
-<div class="menu-item"><a href="CXR_Service.html">Service</a></div>
-<div class="menu-category">Research</div>
-<div class="menu-item"><a href="Research_Overview.html">Overview</a></div>
-<div class="menu-item"><a href="Research_Group.html">Group</a></div>
-<div class="menu-item"><a href="Research_Publications.html">Publications</a></div>
-<div class="menu-item"><a href="Research_Artifacts.html">Artifacts</a></div>
-<div class="menu-category">Presentations</div>
-<div class="menu-item"><a href="Presentations_Talks.html">Invited Talks</a></div>
-<div class="menu-item"><a href="Presentations_Professional.html">Professional Talks</a></div>
-<div class="menu-item"><a href="Presentations_Teaching.html">Teaching</a></div>
+
+  <div class="menu-category">Xingran Chen</div>
+  <div class="menu-item"><a href="index.html">Home</a></div>
+  <div class="menu-item"><a href="CXR_Awards.html">Awards</a></div>
+  <div class="menu-item"><a href="CXR_Service.html">Service</a></div>
+
+  <div class="menu-category">Research</div>
+  <div class="menu-item"><a href="Research_Overview.html">Overview</a></div>
+  <div class="menu-item"><a href="Research_Group.html">Group</a></div>
+  <div class="menu-item"><a href="Research_Publications.html">Publications</a></div>
+  <div class="menu-item"><a href="Research_Artifacts.html">Artifacts</a></div>
+
+  <div class="menu-category">Presentations</div>
+  <div class="menu-item"><a href="Presentations_Talks.html">Invited Talks</a></div>
+  <div class="menu-item"><a href="Presentations_Professional.html">Professional Talks</a></div>
+  <div class="menu-item"><a href="Presentations_Teaching.html">Teaching</a></div>
+
 </td>
-  
-<style>
-.profile-block {
-  line-height: 1.7; 
-}
-.profile-photo {
-  float: left;
-  width: 200px;
-  margin: 0 18px 10px 0;
-  border-radius: 6px;
-}
-  
-.profile-bio {
-  margin: 0;
-  text-align: justify;
-  hyphens: auto;
-}
-.profile-block::after {
-  content: "";
-  display: block;
-  clear: both;
-}
-#layout-content a {
-  color: #527bbd;
-  text-decoration: none;
-}
-</style>
-  
+
+<!-- Main Content -->
+
 <td id="layout-content">
+
 <h1>Xingran Chen (陈星燃)</h1>
+
+<!-- Personal Profile -->
+
 <div class="profile-block">
-  <img src="./CXR_files/CXRAI.png" alt="Xingran Chen" class="profile-photo">
+
+  <img src="./CXR_files/CXRAI.png"
+       alt="Xingran Chen"
+       class="profile-photo">
 
   <p class="profile-bio">
-    Assistant Professor, <a href="https://www.sutd.edu.sg/esd" style="text-decoration:none"><font color="#527bbd">Engineering Systems and Design Pillar</font></a><br>
-    <a href="https://www.sutd.edu.sg/" style="text-decoration:none"><font color="#527bbd">Singapore University of Technology and Design</font></a><br>
-    <a href="https://scholar.google.com/citations?hl=en&authuser=1&user=Ir6zpu4AAAAJ" style="text-decoration:none; color:#527bbd;">Google Scholar</a><br>
+    Assistant Professor, <a href="https://www.sutd.edu.sg/esd">Engineering Systems and Design Pillar</a><br>
+    <a href="https://www.sutd.edu.sg/">Singapore University of Technology and Design</a><br>
+    <a href="https://scholar.google.com/citations?user=Ir6zpu4AAAAJ">Google Scholar</a><br>
     <a href="./CXR_files/cxr_cv.pdf">Full CV</a><br>
     Email: xingranc@ieee.org or chen_xingran@sutd.edu.sg<br>
     Office: 1.702.11, Building 1, 8 Somapah Road, Singapore.
-  <br><br>
 
-  <strong>Bio:</strong> 
-  Xingran Chen is a tenure-track Assistant Professor (as of Jul. 2026) in the Engineering Systems and Design (<a href="https://www.sutd.edu.sg/esd" style="text-decoration:none"><font color="#527bbd">ESD</font></a>) Pillar at Singapore University of Technology and Design (<a href="https://www.sutd.edu.sg/" style="text-decoration:none"><font color="#527bbd">SUTD</font></a>). Prior to joining SUTD, he was a postdoc at Rutgers University (Jan. 2025 - Apr. 2026), and an Assistant Professor at the University of Electronic Science and Technology of China (Sep. 2023 - Apr. 2026). He earned his Ph.D. in Electrical and Systems Engineering (May 2023) from the University of Pennsylvania. Dr. Chen's research focuses on fundamental limits and algorithm design for decentralized learning and decision-making in networked systems. He received the <a href="https://www.comsoc.org/engagement-community/awards/paper/ieee-communications-society-information-theory-society-joint" style="text-decoration:none"><font color="#527bbd">IEEE Communications Society & Information Theory Society Joint Paper Award</font></a> in 2023. Dr. Chen is a member of IEEE. He has actively served the research community as a Guest Editor for <I>China Communications</I> and <I>Entropy</I>, and as an Advisory TPC member or TPC member for major international conferences, including IEEE INFOCOM, IEEE ITW, WiOpt, and IEEE ICC. His research is supported by NSF of China and Ministry of Education of China.
+    <br><br>
+
+    <strong>Bio:</strong>
+
+    Xingran Chen is a tenure-track Assistant Professor (as of Jul. 2026) in the Engineering Systems and Design (<a href="https://www.sutd.edu.sg/esd">ESD</a>) Pillar at Singapore University of Technology and Design (<a href="https://www.sutd.edu.sg/">SUTD</a>).
+    Prior to joining SUTD, he was a postdoc at Rutgers University (Jan. 2025 - Apr. 2026), and an Assistant Professor at the University of Electronic Science and Technology of China (Sep. 2023 - Apr. 2026).
+    He earned his Ph.D. in Electrical and Systems Engineering (May 2023) from the University of Pennsylvania.
+    Dr. Chen's research focuses on fundamental limits and algorithm design for decentralized learning and decision-making in networked systems.
+    He received the <a href="https://www.comsoc.org/engagement-community/awards/paper/ieee-communications-society-information-theory-society-joint">IEEE Communications Society &amp; Information Theory Society Joint Paper Award</a> in 2023.
+    Dr. Chen is a member of IEEE.
+    He has actively served the research community as a Guest Editor for <i>China Communications</i> and <i>Entropy</i>, and as an Advisory TPC member or TPC member for major international conferences, including IEEE INFOCOM, IEEE ITW, WiOpt, and IEEE ICC.
+    His research is supported by NSF of China and Ministry of Education of China.
   </p>
+
 </div>
 
-  
-  
 <!-- Recent News -->
+
 <h2>Recent News</h2>
+
 <ul class="news" id="news-list">
+
   <li>
-  <time datetime="Oct. 2026">Oct. 2026</time>
-  <span>Invited as a TPC member for WiOpt 2027.</span>
-  </li>
-  
-  <li>
-  <time datetime="Oct. 2026">Oct. 2026</time>
-  <span>Our paper <a href="https://arxiv.org/abs/2601.07674" style="text-decoration:none"><font color="#527bbd">Self-Creating Random Walks for Decentralized Learning under Pac-Man Attacks</font></a> has been accepted by <I>IEEE Journal on Selected Areas in Communications (JSAC)</I>.</span>
-  </li>
-  
-  <li>
-  <time datetime="Aug. 2026">Aug. 2026</time>
-  <span>Invited as a TPC member for IEEE ICC 2027.</span>
+    <time datetime="2026-10">Oct. 2026</time>
+    Invited as a TPC member for WiOpt 2027.
   </li>
 
   <li>
-  <time datetime="Jul. 2026">Jul. 2026</time>
-  <span>Our paper <a href="http://xingranchen.com/publications/LoRA.pdf" style="text-decoration:none"><font color="#527bbd">RW-LoRA: Communication-Efficient Decentralized LoRA Fine-Tuning via Random Walks</font></a> has been accepted by <I>IEEE ITW</I>.</span>
+    <time datetime="2026-10">Oct. 2026</time>
+    Our paper <a href="https://arxiv.org/abs/2601.07674">Self-Creating Random Walks for Decentralized Learning under Pac-Man Attacks</a> has been accepted by <i>IEEE Journal on Selected Areas in Communications (JSAC)</i>.
   </li>
 
-   
   <li>
-  <time datetime="Jul. 2026">Jul. 2026</time>
-  <span>Invited as a TPC member for IEEE ITW 2027.</span>
+    <time datetime="2026-08">Aug. 2026</time>
+    Invited as a TPC member for IEEE ICC 2027.
   </li>
-  
+
   <li>
-  <time datetime="Jun. 2026">Jun. 2026</time>
-  <span>Delivered a talk <I>Self-Creating Random Walks for Decentralized Learning under Pac-Man Attacks</I> at Sun Yat-sen University - Zhuhai Campus.</span>
+    <time datetime="2026-07">Jul. 2026</time>
+    Our paper <a href="http://xingranchen.com/publications/LoRA.pdf">RW-LoRA: Communication-Efficient Decentralized LoRA Fine-Tuning via Random Walks</a> has been accepted by <i>IEEE ITW</i>.
   </li>
 
-  
- <li>
-  <time datetime="May 2026">May 2026</time>
-  <span>Delivered a talk <I>Resilient and Efficient Random-Walk-Based Decentralized Learning</I> at the School of Life Science and Technology, University of Electronic Science and Technology of China.</span>
-  </li>
-  
-  <li class="hidden-item">
-  <time datetime="May 2026">May 2026</time>
-  Invited as an advisory TPC member for IEEE INFOCOM 2027.
-  </li> 
-  
-  <li class="hidden-item">
-  <time datetime="Apr. 2026">Apr. 2026</time>
-  I am delighted to announce that I will be joining the Singapore University of Technology and Design (SUTD) as an Assistant Professor.
-  </li> 
-  
-  <li class="hidden-item">
-  <time datetime="Mar. 2026">Mar. 2026</time>
-  <span>Our paper <a href="https://arxiv.org/abs/2508.05663" style="text-decoration:none"><font color="#527bbd">Random Walk Learning and the Pac-Man Attack</font></a> has been accepted by <I>IEEE ISIT</I>.</span>
-  </li>
-  
- <li class="hidden-item">
-  <time datetime="Feb. 2026">Feb. 2026</time>
-  <span>Delivered a talk <I>Walk For Resiliency & Privacy: A Random Walk Framework for Learning at the Edge</I> at the 4th Resilient & Intelligent NextG Systems (RINGS) program PI meeting.</span>
-  </li>
-  
-  
- <li class="hidden-item">
-  <time datetime="Jan. 2026">Jan. 2026</time>
-  <span>Delivered a talk <I>Self-Creating Random Walks for Decentralized Learning under Pac-Man Attacks</I> at ESD Seminar, Singapore University of Technology and Design.</span>
-  </li>
-  
-  <li class="hidden-item">
-  <time datetime="Jan. 2026">Jan. 2026</time>
-  <span>Delivered a talk <I>Random Walk Learning and the Pac-Man Attack</I> at the Joint Mathematics Meetings (JMM), Washington, D.C.</span>
+  <li>
+    <time datetime="2026-07">Jul. 2026</time>
+    Invited as a TPC member for IEEE ITW 2027.
   </li>
 
-  <li class="hidden-item">
-  <time datetime="Jan. 2026">Jan. 2026</time>
-  <span>Our paper <a href="https://arxiv.org/abs/2601.12662" style="text-decoration:none"><font color="#527bbd">Decentralized Learning Strategies for Estimation Error Minimization with Graph Neural Networks
-</font></a> has been accepted by <I>IEEE ICASSP</I>.</span>
-  </li>
-  
-  <li class="hidden-item">
-  <time datetime="Jan. 2026">Jan. 2026</time>
-  <span> Call for papers: The special issue <a href="https://www.mdpi.com/journal/entropy/special_issues/SNXQ5K98E6" style="text-decoration:none"><font color="#527bbd"><I>Goal-Oriented Communication: Freshness, Semantics, and Beyond</I></font></a> has been extended until Sep. 2026.</span>
-  </li>
-  
-  
-  <li class="hidden-item">
-  <time datetime="Oct. 2025">Oct. 2025</time>
-  <span>Delivered a talk <I>Random Walk Learning and the Pac-Man Attack</I> at the Signal and Information Processing (SIP) Seminar Series, Rutgers University.</span>
-  </li>
-  
-  <li class="hidden-item">
-  <time datetime="Aug. 2025">Aug. 2025</time>
-  <span>Invited as a TPC member for WiOpt 2026.</span>
-  </li>
-  
-  <li class="hidden-item">
-  <time datetime="Aug. 2025">Aug. 2025</time>
-  <span>Our paper <a href="https://arxiv.org/abs/2407.02930" style="text-decoration:none"><font color="#527bbd">Timely Requesting for Time-Critical Content Users in Decentralized F-RANs</font></a> has been accepted by <I>IEEE Transactions on Networking (ToN)</I></span>
-  </li>
-  
-  <li class="hidden-item">
-  <time datetime="Jun. 2025">Jun. 2025</time>
-  <span>Our paper <a href="https://arxiv.org/abs/2403.05007" style="text-decoration:none"><font color="#527bbd">Age of Computing: A Metric of Computation Freshness in Communication and Computation Cooperative Networks</font></a> has been accepted by <I>IEEE Transactions on Mobile Computing (TMC)</I></span>
+  <li>
+    <time datetime="2026-06">Jun. 2026</time>
+    Delivered a talk <i>Self-Creating Random Walks for Decentralized Learning under Pac-Man Attacks</i> at Sun Yat-sen University - Zhuhai Campus.
   </li>
 
-  <li class="hidden-item">
-  <time datetime="May 2025">May 2025</time>
-  <span> Call for papers: The special issue <a href="https://www.mdpi.com/journal/entropy/special_issues/SNXQ5K98E6" style="text-decoration:none"><font color="#527bbd"><I>Goal-Oriented Communication: Freshness, Semantics, and Beyond</I></font></a> has been extended until Nov. 2025.</span>
+  <li>
+    <time datetime="2026-05">May 2026</time>
+    Delivered a talk <i>Resilient and Efficient Random-Walk-Based Decentralized Learning</i> at the School of Life Science and Technology, University of Electronic Science and Technology of China.
   </li>
- 
-<li class="hidden-item">
-<time datetime="Jan. 2025">Jan. 2025</time>
-<span>I am currently a postdoctoral researcher at Rutgers University and on academic leave from the University of Electronic Science and Technology of China.</span>
-</li>
+
+  <li>
+    <time datetime="2026-05">May 2026</time>
+    Invited as an advisory TPC member for IEEE INFOCOM 2027.
+  </li>
+
+  <li>
+    <time datetime="2026-04">Apr. 2026</time>
+    I am delighted to announce that I will be joining the Singapore University of Technology and Design (SUTD) as an Assistant Professor.
+  </li>
+
+  <li>
+    <time datetime="2026-03">Mar. 2026</time>
+    Our paper <a href="https://arxiv.org/abs/2508.05663">Random Walk Learning and the Pac-Man Attack</a> has been accepted by <i>IEEE ISIT</i>.
+  </li>
+
+  <li>
+    <time datetime="2026-02">Feb. 2026</time>
+    Delivered a talk <i>Walk For Resiliency &amp; Privacy: A Random Walk Framework for Learning at the Edge</i> at the 4th Resilient &amp; Intelligent NextG Systems (RINGS) program PI meeting.
+  </li>
+
+  <li>
+    <time datetime="2026-01">Jan. 2026</time>
+    Delivered a talk <i>Self-Creating Random Walks for Decentralized Learning under Pac-Man Attacks</i> at ESD Seminar, Singapore University of Technology and Design.
+  </li>
+
+  <li>
+    <time datetime="2026-01">Jan. 2026</time>
+    Delivered a talk <i>Random Walk Learning and the Pac-Man Attack</i> at the Joint Mathematics Meetings (JMM), Washington, D.C.
+  </li>
+
+  <li>
+    <time datetime="2026-01">Jan. 2026</time>
+    Our paper <a href="https://arxiv.org/abs/2601.12662">Decentralized Learning Strategies for Estimation Error Minimization with Graph Neural Networks</a> has been accepted by <i>IEEE ICASSP</i>.
+  </li>
+
+  <li>
+    <time datetime="2026-01">Jan. 2026</time>
+    Call for papers: The special issue <a href="https://www.mdpi.com/journal/entropy/special_issues/SNXQ5K98E6"><i>Goal-Oriented Communication: Freshness, Semantics, and Beyond</i></a> has been extended until Sep. 2026.
+  </li>
+
+  <li>
+    <time datetime="2025-10">Oct. 2025</time>
+    Delivered a talk <i>Random Walk Learning and the Pac-Man Attack</i> at the Signal and Information Processing (SIP) Seminar Series, Rutgers University.
+  </li>
+
+  <li>
+    <time datetime="2025-08">Aug. 2025</time>
+    Invited as a TPC member for WiOpt 2026.
+  </li>
+
+  <li>
+    <time datetime="2025-08">Aug. 2025</time>
+    Our paper <a href="https://arxiv.org/abs/2407.02930">Timely Requesting for Time-Critical Content Users in Decentralized F-RANs</a> has been accepted by <i>IEEE Transactions on Networking (ToN)</i>.
+  </li>
+
+  <li>
+    <time datetime="2025-06">Jun. 2025</time>
+    Our paper <a href="https://arxiv.org/abs/2403.05007">Age of Computing: A Metric of Computation Freshness in Communication and Computation Cooperative Networks</a> has been accepted by <i>IEEE Transactions on Mobile Computing (TMC)</i>.
+  </li>
+
+  <li>
+    <time datetime="2025-05">May 2025</time>
+    Call for papers: The special issue <a href="https://www.mdpi.com/journal/entropy/special_issues/SNXQ5K98E6"><i>Goal-Oriented Communication: Freshness, Semantics, and Beyond</i></a> has been extended until Nov. 2025.
+  </li>
+
+  <li>
+    <time datetime="2025-01">Jan. 2025</time>
+    I am currently a postdoctoral researcher at Rutgers University and on academic leave from the University of Electronic Science and Technology of China.
+  </li>
+
 </ul>
 
 <div class="controls">
-  <button id="toggle-btn" class="btn" aria-expanded="false" aria-controls="news-list">More</button>
+  <button type="button"
+          id="toggle-btn"
+          class="btn"
+          aria-expanded="false"
+          aria-controls="news-list">More</button>
 </div>
 
-<style>
-.news { list-style:none; padding:0; margin:0; }
-.news li { margin:6px 0; }
-.news time { color:#666; margin-right:8px; white-space:nowrap; }
-.hidden-item { display:none; }
-.btn { margin-top:8px; padding:6px 12px; border:1px solid #ccc; border-radius:6px; background:#fff; cursor:pointer; }
-</style>
-
 <script>
-(function(){
-  const btn = document.getElementById('toggle-btn');
-  const list = document.getElementById('news-list');
-  const extras = () => list.querySelectorAll('.hidden-item');
-
-  function setExpanded(expanded){
-    btn.setAttribute('aria-expanded', String(expanded));
-    extras().forEach(li => li.style.display = expanded ? 'list-item' : 'none');
-    btn.textContent = expanded ? 'Less' : 'More';
-  }
-
-
-  btn.addEventListener('click', () => {
-    const expanded = btn.getAttribute('aria-expanded') === 'true';
-    setExpanded(!expanded);
+  document.getElementById('toggle-btn').addEventListener('click', function () {
+    const expanded = document.getElementById('news-list').classList.toggle('expanded');
+    this.textContent = expanded ? 'Less' : 'More';
+    this.setAttribute('aria-expanded', String(expanded));
   });
-})();
 </script>
+
 <!-- End of Recent News -->
 
-  
 </td>
 </tr>
-</tbody></table>
+</tbody>
+</table>
 
-
-</body></html>
+</body>
+</html>
